@@ -1,0 +1,32 @@
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+*.code-workspace
+
+# Arduino / PlatformIO
+.pio/
+build/
+*.hex
+*.bin
+*.elf
+*.map
+*.eep
+*.lst
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Local test exports
+data/*.csv
+outputs/*
+!outputs/README.md
+
+# Secrets
+.env
+.env.*

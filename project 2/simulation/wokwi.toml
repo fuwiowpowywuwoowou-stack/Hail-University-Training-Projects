@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = "../arduino_code/anti_theft_locker.ino"
+elf = ""
