@@ -49,6 +49,14 @@ PIN entry is masked on the LCD. In Protected Mode, after an alarm is cleared, th
 
 Connect all components to a common ground. Use a suitable current-limiting resistor for each LED. The sketch uses the I2C LCD configuration from the project circuit and the `Adafruit_LiquidCrystal` library; other LCD backpacks may require a different library or address configuration.
 
+## Screenshots
+
+The circuit image shows the I2C LCD wiring used by the unified sketch. The animated simulation illustrates PIN entry and the standard access flow.
+
+![Unified access-control circuit](images/access_control_circuit.png)
+
+![PIN entry and normal access simulation](images/normal_access_demo.gif)
+
 ## Software requirements and setup
 
 The sketch uses Arduino C/C++ and these libraries:
@@ -101,6 +109,7 @@ Arduino-PIN-Access-Control/
 ├── firmware/
 │   └── PIN_Access_Control/
 │       └── PIN_Access_Control.ino   # Project firmware
+├── images/                          # Circuit and simulation screenshots
 ├── requirement/                     # COOP report requirements and templates
 ├── final report/                    # Training report
 └── README.md
