@@ -1,8 +1,8 @@
-# Anti-Theft Locker Embedded System — Phase 2 Final
 
-A virtual embedded-system prototype of an anti-theft locker using Arduino UNO, 4×4 keypad authentication, 16×2 I2C LCD, servo-based locking, status LEDs, buzzer feedback, failed-attempt detection, and a temporary security lockout.
 
-> **Current scope:** Phase 2 final. The verified implementation is keypad/password based. RFID, fingerprint, tamper sensor, GSM/Wi-Fi alerts, and access logging are future extensions, not claimed as completed features.
+A projct embedded-system prototype of an anti-theft locker using Arduino UNO, 4×4 keypad authentication, 16×2 I2C LCD, servo-based locking, status LEDs, buzzer feedback, failed-attempt detection, and a temporary security lockout.
+
+> **Current scope:** Phase  final. The verified implementation is keypad/password based. RFID, fingerprint, tamper sensor, GSM/Wi-Fi alerts, and access logging are future extensions, not claimed as completed features.
 
 ## Verified Phase 2 Features
 
@@ -202,9 +202,3 @@ This phase is a student virtual prototype. The project brief describes RFID/biom
 - Solenoid lock with driver/relay
 - ESP32-based connected version
 
-## Author
-
-**Ajaya Kumar Sahoo**
-
-B.Tech Computer Science & Engineering  
-Embedded Systems Project
