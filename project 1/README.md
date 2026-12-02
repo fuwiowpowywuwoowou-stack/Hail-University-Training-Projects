@@ -1,9 +1,4 @@
-# Digital Combination Lock — Arduino and Proteus
 
-[![Arduino](https://img.shields.io/badge/platform-Arduino%20Uno-00979D?logo=arduino&logoColor=white)](https://www.arduino.cc/)
-[![Simulation](https://img.shields.io/badge/simulation-Proteus%208-6E40C9)](#simulation-and-results)
-[![Language](https://img.shields.io/badge/language-Arduino%20C%2B%2B-00599C?logo=c%2B%2B&logoColor=white)](https://docs.arduino.cc/language-reference/)
-[![Course Project](https://img.shields.io/badge/type-embedded%20systems%20project-0F766E)](#overview)
 
 > A simulated Arduino Uno access-control system with keypad authentication, LCD feedback, servo-actuated locking, and a three-attempt lockout policy.
 
@@ -152,13 +147,4 @@ Potential improvements for future versions include:
 - **Millis()-based non-blocking timing**: To improve system responsiveness during timed states.
 - **Multi-user password table**: To support multiple users.
 - **Wireless notification module**: For remote security monitoring.
-
-## Authors
-
-- **Ahmed Osrof**
-- **Abdul Rahman Salah**
-
-## Maintainer
-
-[Ahmed Osrof](https://github.com/Ahmedosrf)
 
